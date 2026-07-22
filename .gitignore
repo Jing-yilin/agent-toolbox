@@ -2,6 +2,14 @@
 .env
 .env.*
 !.env.example
+*.log
+*.skill
+.claude/
+.pi-subagents/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
 node_modules/
 dist/
-*.log
+target/
