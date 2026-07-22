@@ -24,6 +24,10 @@ Browse the [skills index](skills/README.md), then copy or link a skill directory
 ## Available skills
 
 - [`checking-agent-usage`](skills/checking-agent-usage/) — inspect Claude Code and Codex limits and route work to available quota.
+- [`devin`](skills/devin/) — use Devin for Terminal and route GitHub PR reviews to Devin Review.
+- [`html-present`](skills/html-present/) — generate polished, self-contained HTML presentations.
+- [`htmlshare`](skills/htmlshare/) — publish HTML through a Cloudflare Workers KV-backed share site.
+- [`mineru`](skills/mineru/) — extract documents to Markdown with MinerU.
 - [`remote-agent-communication`](skills/remote-agent-communication/) — communicate with remote Pi and Claude Code agents over SSH and tmux.
 
 ## Adding an item
@@ -31,7 +35,7 @@ Browse the [skills index](skills/README.md), then copy or link a skill directory
 Each item should include:
 
 1. A clear entrypoint (`SKILL.md` for skills; README for other item types).
-2. A lowercase `dependencies.md` when environment variables, external executables, services, accounts, OS permissions, or hardware are required.
+2. A brief lowercase `dependencies.md` listing required external tools, environment variables, services, accounts, permissions, or hardware. Leave routine installation details to the agent.
 3. No credentials, personal data, generated sessions, or machine-specific paths.
 4. For third-party work: upstream URL, pinned version or commit, license, and local modifications.
 

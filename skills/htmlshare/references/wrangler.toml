@@ -1,0 +1,11 @@
+# Replace the namespace ID, then run `wrangler deploy` from this directory.
+# Configure a custom domain separately or use the generated workers.dev URL.
+
+name = "htmlshare"
+main = "worker.js"
+compatibility_date = "2026-05-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "SHARE"
+id = "YOUR_KV_NAMESPACE_ID"
